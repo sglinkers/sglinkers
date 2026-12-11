@@ -15,13 +15,3 @@ We help SEO agencies, SaaS companies, and brands in the USA, UK, Canada, and Aus
 ## Links
 - Website: https://sglinkers.ai.studio
 - Substack: https://sglinkers.substack.com
-- Medium: https://medium.com/@gazzalgillani1
-
-## Our Blogs
-- AIForTheJob — AI tools for professions: https://aiforthejob.blogspot.com
-- FixIt Home — home DIY and appliance repair: https://fixit-home.blogspot.com
-- SmallBizStack — SaaS comparisons for small business: https://stackforsmall.blogspot.com
-- StarRising — celebrity and entertainment: https://starrisingblog.blogspot.com
-- SafeAPK Guide — safe Android app guides: https://safeapkguide.blogspot.com
-- BudgetBuy Guide — budget product guides: https://budgetbuyguideblog.blogspot.com
-- Gazzellepost — Urdu quotes, stories and poetry: https://gazzellepost.blogspot.com
