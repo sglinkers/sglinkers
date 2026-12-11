@@ -1,16 +1,27 @@
-## Hi there 👋
+# SGLINKERS
 
-<!--
-**sglinkers/sglinkers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Global SEO & Link Building Agency** — Build Authority. Earn Better Rankings.
 
-Here are some ideas to get you started:
+We help SEO agencies, SaaS companies, and brands in the USA, UK, Canada, and Australia earn placements on real publisher sites through direct publisher relationships — no link farms, no PBNs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+- Guest posting
+- Link insertion
+- White-label link building
+- Publisher outreach
+- Contextual backlinks
+- Off-page SEO
+
+## Links
+- Website: https://sglinkers.ai.studio
+- Substack: https://sglinkers.substack.com
+- Medium: https://medium.com/@gazzalgillani1
+
+## Our Blogs
+- AIForTheJob — AI tools for professions: https://aiforthejob.blogspot.com
+- FixIt Home — home DIY and appliance repair: https://fixit-home.blogspot.com
+- SmallBizStack — SaaS comparisons for small business: https://stackforsmall.blogspot.com
+- StarRising — celebrity and entertainment: https://starrisingblog.blogspot.com
+- SafeAPK Guide — safe Android app guides: https://safeapkguide.blogspot.com
+- BudgetBuy Guide — budget product guides: https://budgetbuyguideblog.blogspot.com
+- Gazzellepost — Urdu quotes, stories and poetry: https://gazzellepost.blogspot.com
