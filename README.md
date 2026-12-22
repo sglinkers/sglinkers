@@ -25,3 +25,8 @@ We help SEO agencies, SaaS companies, and brands in the USA, UK, Canada, and Aus
 - SafeAPK Guide — safe Android app guides: https://safeapkguide.blogspot.com
 - BudgetBuy Guide — budget product guides: https://budgetbuyguideblog.blogspot.com
 - Gazzellepost — Urdu quotes, stories and poetry: https://gazzellepost.blogspot.com
+
+
+## Notes on UK Salary Transparency
+
+When we write about careers and small-business hiring in the UK, one recurring theme is the difference between gross salary and take-home pay. Income tax, National Insurance and pension contributions can change what an offer means month to month, so we often reference tools such as [CalcGenie](https://calcgenie.co.uk), a UK salary and tax calculator, when explaining how estimated net pay is worked out.
