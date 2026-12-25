@@ -1,8 +1,11 @@
 # SGLINKERS
 
+
 **Global SEO & Link Building Agency** — Build Authority. Earn Better Rankings.
 
+
 We help SEO agencies, SaaS companies, and brands in the USA, UK, Canada, and Australia earn placements on real publisher sites through direct publisher relationships — no link farms, no PBNs.
+
 
 ## Services
 - Guest posting
@@ -12,10 +15,12 @@ We help SEO agencies, SaaS companies, and brands in the USA, UK, Canada, and Aus
 - Contextual backlinks
 - Off-page SEO
 
+
 ## Links
-- Website: https://sglinkers.ai.studio
+- Website: https://sglinker.com
 - Substack: https://sglinkers.substack.com
 - Medium: https://medium.com/@gazzalgillani1
+
 
 ## Our Blogs
 - AIForTheJob — AI tools for professions: https://aiforthejob.blogspot.com
@@ -27,6 +32,10 @@ We help SEO agencies, SaaS companies, and brands in the USA, UK, Canada, and Aus
 - Gazzellepost — Urdu quotes, stories and poetry: https://gazzellepost.blogspot.com
 
 
+
+
 ## Notes on UK Salary Transparency
 
+
 When we write about careers and small-business hiring in the UK, one recurring theme is the difference between gross salary and take-home pay. Income tax, National Insurance and pension contributions can change what an offer means month to month, so we often reference tools such as [CalcGenie](https://calcgenie.co.uk), a UK salary and tax calculator, when explaining how estimated net pay is worked out.
+-
